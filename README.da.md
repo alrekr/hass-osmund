@@ -2,10 +2,12 @@
 
 *[Read in English](README.md)*
 
-Uofficiel, community-vedligeholdt Home Assistant-integration til det danske elselskab **Osmund Energi**, baseret på det officielle [Osmund Energi API](https://osmundenergi.dk/docs/osmund-api/openapi.yaml).
+Uofficiel, community-vedligeholdt Home Assistant-integration (`osmund_community`) til det danske elselskab **Osmund Energi**, baseret på [Osmund Energi API](https://osmundenergi.dk/docs/osmund-api/openapi.yaml).
+
+Leder du efter Osmund Energis egen officielle integration? Se **[os-energy/osmund-homeassistant](https://github.com/os-energy/osmund-homeassistant)** (domænet `osmund`). Fordi `osmund_community` bruger et separat domæne, konflikter den ikke med den officielle integration og fokuserer på udvidede sensorer (spot-/tarifopdeling, dagens/morgendagens min./maks./gennemsnit, `Tidspunkt for laveste pris i dag`), handlingen `osmund_community.get_prices`, indstillings- og omkonfigureringsflow, diagnostik samt 30-dages udløbsadvarsler for API-nøglen.
 
 > [!NOTE]
-> Denne integration (`osmund_community`) er et uafhængigt projekt og er **ikke tilknyttet, godkendt eller understøttet af Osmund Energi eller os.energy** (se [os-energy/osmund-homeassistant](https://github.com/os-energy/osmund-homeassistant) for Osmunds egen officielle integration). Osmund Energi API'et er i beta og kræver **Osmund Plus** på mindst én lokation; endpoints og datastruktur kan ændre sig uden varsel.
+> Denne integration er et uafhængigt community-projekt og er **ikke tilknyttet, godkendt eller understøttet af Osmund Energi eller os.energy**. Osmund Energi API'et er i beta og kræver **Osmund Plus** på mindst én lokation; endpoints og datastruktur kan ændre sig uden varsel.
 
 ## Installation
 

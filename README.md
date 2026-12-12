@@ -2,10 +2,12 @@
 
 *[Læs på dansk](https://github.com/alrekr/hass-osmund/blob/main/README.da.md)*
 
-Unofficial, community-maintained Home Assistant integration for the Danish electricity provider **Osmund Energi**, powered by the official [Osmund Energi API](https://osmundenergi.dk/docs/osmund-api/openapi.yaml).
+Unofficial, community-maintained Home Assistant integration (`osmund_community`) for the Danish electricity provider **Osmund Energi**, powered by the [Osmund Energi API](https://osmundenergi.dk/docs/osmund-api/openapi.yaml).
+
+Looking for Osmund Energi's own official integration? See **[os-energy/osmund-homeassistant](https://github.com/os-energy/osmund-homeassistant)** (domain `osmund`). Because `osmund_community` uses a separate domain, it does not conflict with the official integration and focuses on extended sensors (spot/tariff breakdown, today/tomorrow min/max/avg, `Lowest price time today`), the `osmund_community.get_prices` action, options and reconfigure flows, diagnostics, and 30-day API key expiry warnings.
 
 > [!NOTE]
-> This integration (`osmund_community`) is an independent project and is **not affiliated with, endorsed by, or supported by Osmund Energi or os.energy** (for Osmund's own official integration, see [os-energy/osmund-homeassistant](https://github.com/os-energy/osmund-homeassistant)). The Osmund Energi API is currently in beta and requires **Osmund Plus** on at least one location; endpoints and schemas may change without notice.
+> This integration is an independent community project and is **not affiliated with, endorsed by, or supported by Osmund Energi or os.energy**. The Osmund Energi API is currently in beta and requires **Osmund Plus** on at least one location; endpoints and schemas may change without notice.
 
 <!-- ha-marketplace:exclude-start -->
 ## Installation
