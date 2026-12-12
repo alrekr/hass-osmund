@@ -44,7 +44,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Osmund Energi options",
+        "title": "Osmund Community options",
         "data": {
           "price_resolution": "Electricity price resolution",
           "redact_location_labels": "Redact location labels in diagnostics"
@@ -189,7 +189,7 @@
       "fields": {
         "config_entry_id": {
           "name": "Integration entry",
-          "description": "Osmund Energi config entry (optional when only one is configured)."
+          "description": "Osmund Community config entry (optional when only one is configured)."
         },
         "location_id": {
           "name": "Location ID",
@@ -208,13 +208,13 @@
   },
   "exceptions": {
     "no_loaded_entries": {
-      "message": "No loaded Osmund Energi integration entries were found."
+      "message": "No loaded Osmund Community integration entries were found."
     },
     "entry_not_loaded": {
-      "message": "Osmund Energi config entry {entry_id} is not loaded or does not exist."
+      "message": "Osmund Community config entry {entry_id} is not loaded or does not exist."
     },
     "multiple_entries": {
-      "message": "Multiple Osmund Energi entries are configured; specify config_entry_id."
+      "message": "Multiple Osmund Community entries are configured; specify config_entry_id."
     },
     "missing_prices_scope": {
       "message": "This Osmund Energi API key does not have the prices:read scope."
@@ -235,7 +235,7 @@
   "issues": {
     "api_key_expiring": {
       "title": "Osmund Energi API key expiring soon",
-      "description": "The API key {key_name} for {entry_title} expires on {expires_at} ({days_remaining} day(s) remaining). Create a new key on Osmund Energi My page and use Reconfigure on the Osmund Energi integration card to rotate it before it expires."
+      "description": "The API key {key_name} for {entry_title} expires on {expires_at} ({days_remaining} day(s) remaining). Create a new key on Osmund Energi My page and use Reconfigure on the Osmund Community integration card to rotate it before it expires."
     }
   }
 }

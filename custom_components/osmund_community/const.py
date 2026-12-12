@@ -1,6 +1,6 @@
 """Constants for the Osmund Energi integration."""
 
-DOMAIN = "osmund_energi"
+DOMAIN = "osmund_community"
 
 API_BASE_URL = "https://api.osmundenergi.dk"
 DANISH_TZ_NAME = "Europe/Copenhagen"

@@ -44,7 +44,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Indstillinger for Osmund Energi",
+        "title": "Indstillinger for Osmund Community",
         "data": {
           "price_resolution": "Opløsning på elpriser",
           "redact_location_labels": "Skjul lokationsnavne i diagnostik"
@@ -189,7 +189,7 @@
       "fields": {
         "config_entry_id": {
           "name": "Integrationspost",
-          "description": "Osmund Energi-konfigurationspost (valgfri, når der kun er én konfigureret)."
+          "description": "Osmund Community-konfigurationspost (valgfri, når der kun er én konfigureret)."
         },
         "location_id": {
           "name": "Lokations-ID",
@@ -208,13 +208,13 @@
   },
   "exceptions": {
     "no_loaded_entries": {
-      "message": "Ingen indlæste Osmund Energi-integrationer blev fundet."
+      "message": "Ingen indlæste Osmund Community-integrationer blev fundet."
     },
     "entry_not_loaded": {
-      "message": "Osmund Energi-konfigurationen {entry_id} er ikke indlæst eller findes ikke."
+      "message": "Osmund Community-konfigurationen {entry_id} er ikke indlæst eller findes ikke."
     },
     "multiple_entries": {
-      "message": "Flere Osmund Energi-konfigurationer er opsat; angiv config_entry_id."
+      "message": "Flere Osmund Community-konfigurationer er opsat; angiv config_entry_id."
     },
     "missing_prices_scope": {
       "message": "Denne Osmund Energi API-nøgle har ikke rettigheden prices:read."
@@ -235,7 +235,7 @@
   "issues": {
     "api_key_expiring": {
       "title": "Osmund Energi API-nøgle udløber snart",
-      "description": "API-nøglen {key_name} for {entry_title} udløber den {expires_at} ({days_remaining} dag(e) tilbage). Opret en ny nøgle på Osmund Energi Min side og brug Omkonfigurer på Osmund Energi-integrationskortet for at udskifte den, før den udløber."
+      "description": "API-nøglen {key_name} for {entry_title} udløber den {expires_at} ({days_remaining} dag(e) tilbage). Opret en ny nøgle på Osmund Energi Min side og brug Omkonfigurer på Osmund Community-integrationskortet for at udskifte den, før den udløber."
     }
   }
 }

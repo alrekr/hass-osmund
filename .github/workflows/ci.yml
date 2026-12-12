@@ -27,7 +27,7 @@ jobs:
         run: uv run ruff check .
 
       - name: Type check with mypy
-        run: uv run mypy custom_components/osmund_energi scripts
+        run: uv run mypy custom_components/osmund_community scripts
 
       - name: Run unit tests
         run: uv run pytest

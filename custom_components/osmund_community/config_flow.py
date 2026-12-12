@@ -126,7 +126,7 @@ class OsmundEnergiConfigFlow(ConfigFlow, domain=DOMAIN):  # type: ignore[call-ar
                     await self.async_set_unique_id(key_details.unique_id)
                     self._abort_if_unique_id_configured()
                     return self.async_create_entry(
-                        title=f"Osmund Energi ({key_details.name})",
+                        title=f"Osmund Community ({key_details.name})",
                         data={CONF_API_KEY: api_key},
                         options={
                             CONF_REDACT_LOCATION_LABELS: redact_labels,

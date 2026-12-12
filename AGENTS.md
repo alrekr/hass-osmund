@@ -4,9 +4,9 @@ Guidance for AI coding assistants and contributors working in this repository (`
 
 ## Project Overview
 
-- **What it is:** Home Assistant Marketplace / HACS custom integration for the Danish electricity provider **Osmund Energi** (domain: `osmund_energi`, Apache-2.0 license).
+- **What it is:** Home Assistant Marketplace / HACS custom integration for the Danish electricity provider **Osmund Energi** (domain: `osmund_community`, Apache-2.0 license).
 - **Layout:**
-  - `custom_components/osmund_energi/` — integration code, `manifest.json`, `brand/` icons, `services.yaml`, and `translations/{en,da}.json`.
+  - `custom_components/osmund_community/` — integration code, `manifest.json`, `brand/` icons, `services.yaml`, and `translations/{en,da}.json`.
   - `hacs.json` — Marketplace / HACS metadata (`country: "DK"`).
   - `scripts/` — `check_secrets.py`, `smoke_test.py`, `check_openapi.py`.
   - `tests/` — standalone unit tests using `pytest` + minimal HA stubs (no full Home Assistant Core install required).
@@ -27,9 +27,9 @@ Guidance for AI coding assistants and contributors working in this repository (`
 - **Respect Osmund API rate limits** (60/min per key, 120/hr account, 1000/day Danish day):
   - Gate metered fetches with `consumptionThrough` / `ratedThrough` cursors and daily lookbacks.
   - Honor `Retry-After` through the shared `RateLimitGate`.
-  - Keep `osmund_energi.get_prices` served from cache (0 API calls) whenever cached.
+  - Keep `osmund_community.get_prices` served from cache (0 API calls) whenever cached.
 - **Logging:** Use `logging.getLogger(__name__)`. Deduplicate repeated endpoint `WARNING`s (log first failure as `WARNING`, repeats as `DEBUG`, recovery as `INFO`).
-- **Stability:** Do not change existing entity `unique_id`s, device identifiers, or Energy Dashboard statistic IDs (`osmund_energi:<slug>_energy_consumption` / `_energy_cost`) without an explicit migration.
+- **Stability:** Do not change existing entity `unique_id`s, device identifiers, or Energy Dashboard statistic IDs (`osmund_community:<slug>_energy_consumption` / `_energy_cost`) without an explicit migration.
 
 ## Home Assistant, Hassfest & Marketplace Rules
 
@@ -59,7 +59,7 @@ Run all checks before committing or pushing:
 
 ```sh
 uv run ruff check .
-uv run mypy custom_components/osmund_energi scripts
+uv run mypy custom_components/osmund_community scripts
 uv run pytest
 python3 scripts/check_secrets.py
 ```

@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a problem with the Osmund Energi integration
+description: Report a problem with the Osmund Community integration
 labels: ["bug"]
 body:
   - type: markdown
@@ -21,8 +21,8 @@ body:
     id: versions
     attributes:
       label: Versions
-      description: Home Assistant version and Osmund Energi integration version.
-      placeholder: "Home Assistant 2026.11.x, Osmund Energi 0.1.0"
+      description: Home Assistant version and Osmund Community integration version.
+      placeholder: "Home Assistant 2026.11.x, Osmund Community 0.1.0"
     validations:
       required: true
 
@@ -31,7 +31,7 @@ body:
     attributes:
       label: Diagnostics data
       description: >
-        In Home Assistant, go to **Settings → Devices & services → Osmund Energi**,
+        In Home Assistant, go to **Settings → Devices & services → Osmund Community**,
         open the three-dots menu (`⋮`), click **Download diagnostics**, and paste or
         attach the JSON here.
       render: json
@@ -41,7 +41,7 @@ body:
     attributes:
       label: Debug logs
       description: >
-        Go to **Settings → Devices & services → Osmund Energi → Enable debug logging**,
+        Go to **Settings → Devices & services → Osmund Community → Enable debug logging**,
         reproduce the problem, click **Disable debug logging** to download the log file,
         and paste the relevant lines here.
       render: text

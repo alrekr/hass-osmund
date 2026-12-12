@@ -4,7 +4,7 @@ get_prices:
       required: false
       selector:
         config_entry:
-          integration: osmund_energi
+          integration: osmund_community
     location_id:
       required: false
       example: "0192f3a1-7c2e-7b1a-9d3e-2f6a8c1e4b10"

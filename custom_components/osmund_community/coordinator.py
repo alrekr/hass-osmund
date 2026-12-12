@@ -718,7 +718,7 @@ class OsmundPriceCoordinator(DataUpdateCoordinator[dict[str, LocationPrices]]):
         self.rate_limit_gate = rate_limit_gate
 
         self._cache: dict[str, LocationPrices] = {}
-        # Cache for alternate-resolution requests from osmund_energi.get_prices
+        # Cache for alternate-resolution requests from osmund_community.get_prices
         self._service_cache: dict[tuple[str, str, str], tuple[PriceDay, datetime]] = {}
         self._warned_access: set[str] = set()
         self._failing_endpoints: set[str] = set()

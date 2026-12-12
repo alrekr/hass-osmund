@@ -1,6 +1,6 @@
 {
-  "domain": "osmund_energi",
-  "name": "Osmund Energi",
+  "domain": "osmund_community",
+  "name": "Osmund Community",
   "after_dependencies": [
     "recorder"
   ],
@@ -17,5 +17,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/alrekr/hass-osmund/issues",
   "requirements": [],
-  "version": "0.1.6"
+  "version": "0.2.0"
 }

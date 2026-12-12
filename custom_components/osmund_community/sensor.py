@@ -91,7 +91,7 @@ def _account_device_info(entry: OsmundConfigEntry) -> DeviceInfo:
     """Build DeviceInfo for the Osmund Energi account."""
     return DeviceInfo(
         identifiers={(DOMAIN, f"account_{entry.entry_id}")},
-        name="Osmund Energi",
+        name="Osmund Community",
         manufacturer="Osmund Energi",
         model="Account",
         entry_type=DeviceEntryType.SERVICE,

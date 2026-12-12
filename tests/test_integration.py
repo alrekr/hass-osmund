@@ -12,7 +12,7 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-INTEGRATION_DIR = REPO_ROOT / "custom_components" / "osmund_energi"
+INTEGRATION_DIR = REPO_ROOT / "custom_components" / "osmund_community"
 
 
 def test_translations_cover_all_sensor_keys_and_selectors() -> None:
@@ -676,13 +676,13 @@ def test_statistics_slug_window_and_cumulative_sums() -> None:
         cph = ZoneInfo("Europe/Copenhagen")
 
         loc_id = "01a1faca-3a2e-7407-a556-559f006e2f31"
-        assert (
-            stats.consumption_statistic_id(loc_id)
-            == "osmund_energi:01a1faca_3a2e_7407_a556_559f006e2f31_energy_consumption"
+        assert stats.consumption_statistic_id(loc_id) == (
+            "osmund_community:"
+            "01a1faca_3a2e_7407_a556_559f006e2f31_energy_consumption"
         )
         assert (
             stats.cost_statistic_id(loc_id)
-            == "osmund_energi:01a1faca_3a2e_7407_a556_559f006e2f31_energy_cost"
+            == "osmund_community:01a1faca_3a2e_7407_a556_559f006e2f31_energy_cost"
         )
 
         # Initial backfill window (30 days) vs incremental 5-day lookback
@@ -1298,7 +1298,7 @@ def test_key_expiry_repair_issue_lifecycle() -> None:
         )
         coord.update_key_expiry_issue(object(), entry, fresh_key, now_utc)
         assert len(created) == 1
-        assert deleted == [("osmund_energi", "api_key_expiring_entry-1")]
+        assert deleted == [("osmund_community", "api_key_expiring_entry-1")]
     finally:
         _restore_modules(saved)
 
@@ -1421,7 +1421,7 @@ async def test_async_remove_config_entry_device() -> None:
 
         # Account device cannot be removed manually
         acct_dev = types.SimpleNamespace(
-            identifiers={("osmund_energi", "account_entry-1")}
+            identifiers={("osmund_community", "account_entry-1")}
         )
         assert (
             await init_mod.async_remove_config_entry_device(object(), entry, acct_dev)
@@ -1430,7 +1430,7 @@ async def test_async_remove_config_entry_device() -> None:
 
         # Active open location device cannot be removed manually
         active_dev = types.SimpleNamespace(
-            identifiers={("osmund_energi", "loc-active")}
+            identifiers={("osmund_community", "loc-active")}
         )
         assert (
             await init_mod.async_remove_config_entry_device(object(), entry, active_dev)
@@ -1439,7 +1439,7 @@ async def test_async_remove_config_entry_device() -> None:
 
         # Closed/removed location device can be removed manually
         stale_dev = types.SimpleNamespace(
-            identifiers={("osmund_energi", "loc-closed")}
+            identifiers={("osmund_community", "loc-closed")}
         )
         assert (
             await init_mod.async_remove_config_entry_device(object(), entry, stale_dev)
@@ -1527,15 +1527,15 @@ def test_stale_location_device_pruning() -> None:
             [
                 types.SimpleNamespace(
                     id="dev-acct",
-                    identifiers={("osmund_energi", "account_entry-1")},
+                    identifiers={("osmund_community", "account_entry-1")},
                 ),
                 types.SimpleNamespace(
                     id="dev-active",
-                    identifiers={("osmund_energi", "loc-1")},
+                    identifiers={("osmund_community", "loc-1")},
                 ),
                 types.SimpleNamespace(
                     id="dev-stale",
-                    identifiers={("osmund_energi", "loc-gone")},
+                    identifiers={("osmund_community", "loc-gone")},
                 ),
             ]
         )

@@ -8,13 +8,13 @@ from pathlib import Path
 import pytest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-INTEGRATION_DIR = REPO_ROOT / "custom_components" / "osmund_energi"
+INTEGRATION_DIR = REPO_ROOT / "custom_components" / "osmund_community"
 
 
 @pytest.fixture(scope="session")
 def osmund_api() -> types.ModuleType:
     """Load `api.py` standalone so unit tests run without Home Assistant installed."""
-    pkg_name = "osmund_energi_test_pkg"
+    pkg_name = "osmund_community_test_pkg"
     if f"{pkg_name}.api" in sys.modules:
         return sys.modules[f"{pkg_name}.api"]
 

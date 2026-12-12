@@ -19,12 +19,12 @@ from pathlib import Path
 import aiohttp
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-INTEGRATION_DIR = REPO_ROOT / "custom_components" / "osmund_energi"
+INTEGRATION_DIR = REPO_ROOT / "custom_components" / "osmund_community"
 
 
 def _load_api_module() -> types.ModuleType:
     """Import `api.py` without requiring Home Assistant to be installed."""
-    pkg_name = "osmund_energi_standalone"
+    pkg_name = "osmund_community_standalone"
     pkg = types.ModuleType(pkg_name)
     pkg.__path__ = [str(INTEGRATION_DIR)]
     sys.modules[pkg_name] = pkg
