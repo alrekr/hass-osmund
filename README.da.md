@@ -15,30 +15,36 @@ Leder du efter Osmund Energis egen officielle integration? Se **[os-energy/osmun
 
 [![Åbn din Home Assistant-instans og åbn repositoriet i Home Assistant Marketplace eller HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=alrekr&repository=hass-osmund&category=integration)
 
-Klik på knappen ovenfor for at åbne repositoriet direkte i **Home Assistant Marketplace** (2026.11+) eller **HACS** (< 2026.11), bekræft tilføjelsen som brugerdefineret repository hvis du bliver spurgt, og vælg **Installér** / **Download**.
+Klik på knappen ovenfor for at åbne **Osmund Community** direkte i **Home Assistant Marketplace** (2026.11+) eller **HACS** (< 2026.11) og vælg **Installér** / **Download** (bekræft tilføjelsen som brugerdefineret repository først, hvis du bliver spurgt).
 
 ### Home Assistant Marketplace (2026.11 og nyere)
 
-Da integrationen endnu ikke findes i det almindelige Marketplace-katalog, tilføjes den via GitHub-link:
-
 1. Gå til **Indstillinger → Marketplace** i Home Assistant (første gang skal du acceptere advarslen om community-indhold).
-2. Vælg **Tilføj fra link** (*Add from link*) øverst til højre.
-3. Hvis du bliver bedt om at forbinde GitHub, skal du følge trinnene på skærmen (Marketplace kræver en GitHub-forbindelse for at tilføje brugerdefinerede repositories via link; forbindelsen læser kun offentlige repository-oplysninger).
-4. Under **GitHub-link** indtastes:
-   ```text
-   https://github.com/alrekr/hass-osmund
-   ```
-   *(Du kan også nøjes med `alrekr/hass-osmund`.)*
-5. Vælg **Tilføj** (*Add*). Hvis Marketplace ikke selv kan genkende typen, vælg **Integration** under **Type** og klik **Tilføj** igen.
-6. Åbn **Osmund Community** i listen, og vælg **Installér** (og bekræft versionen).
-7. Home Assistant åbner normalt opsætningsguiden med det samme — hvis ikke (eller hvis du bliver bedt om at genstarte først), genstart og fortsæt til [Opsætning](#opsætning).
+2. Søg efter **Osmund Community**, åbn den, og vælg **Installér** (og bekræft versionen).
+3. Home Assistant åbner normalt opsætningsguiden med det samme — hvis ikke (eller hvis du bliver bedt om at genstarte først), genstart og fortsæt til [Opsætning](#opsætning).
 
 ### HACS (Home Assistant 2026.10 og ældre)
 
 1. Åbn **HACS** i Home Assistant.
-2. Åbn **⋮**-menuen øverst til højre, og vælg **Brugerdefinerede repositories** (*Custom repositories*).
-3. Indtast `https://github.com/alrekr/hass-osmund`, vælg kategorien **Integration**, og klik **Tilføj**.
-4. Søg efter **Osmund Community**, vælg **Download**, og genstart Home Assistant.
+2. Søg efter **Osmund Community**, vælg **Download**, og genstart Home Assistant.
+
+<details>
+<summary>Alternativ: tilføj som brugerdefineret repository (hvis endnu ikke i kataloget)</summary>
+
+**Home Assistant Marketplace (2026.11 og nyere):**
+
+1. Gå til **Indstillinger → Marketplace**, og vælg **Tilføj fra link** (*Add from link*) øverst til højre.
+2. Hvis du bliver bedt om at forbinde GitHub, skal du følge trinnene på skærmen (Marketplace kræver en GitHub-forbindelse for at tilføje brugerdefinerede repositories via link; forbindelsen læser kun offentlige repository-oplysninger).
+3. Under **GitHub-link** indtastes `https://github.com/alrekr/hass-osmund` (eller `alrekr/hass-osmund`), og klik **Tilføj** (*Add*). Hvis Marketplace spørger om typen, vælg **Integration** under **Type** og klik **Tilføj** igen.
+4. Åbn **Osmund Community** i listen, og vælg **Installér**.
+
+**HACS (Home Assistant 2026.10 og ældre):**
+
+1. Åbn **HACS**, åbn **⋮**-menuen øverst til højre, og vælg **Brugerdefinerede repositories** (*Custom repositories*).
+2. Indtast `https://github.com/alrekr/hass-osmund`, vælg kategorien **Integration**, og klik **Tilføj**.
+3. Søg efter **Osmund Community**, vælg **Download**, og genstart Home Assistant.
+
+</details>
 
 ## Funktioner
 
